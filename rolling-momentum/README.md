@@ -38,7 +38,7 @@ On the 2010–2023 in-sample period, after costs, the 30-day (monthly) lookback,
 | Buy & Hold, out-of-sample (2024–Jul 2026) | 1.25 | 20.73% | -19.77% |
 | Monthly momentum, out-of-sample (2024–Jul 2026) | 1.27 | 12.32% | -8.73% |
 
-## Why it works, and what it costs
+## Conclusion
 
 - **Lower drawdowns:** the strategy is in cash during sustained declines, so it avoids much of the loss. Out-of-sample, its max drawdown was less than half of buy and hold's.
 - **Lower return:** the strategy re-enters only after prices have already recovered, so it misses part of every rebound. It also pays trading costs that buy and hold doesn't.
